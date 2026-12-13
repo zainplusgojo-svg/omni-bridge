@@ -1,0 +1,6 @@
+{
+  "name": "OmniBridge Browser",
+  "description": "Multi-AI parallel desktop browser architecture, problem-solver blueprint, and interactive dual-page workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
